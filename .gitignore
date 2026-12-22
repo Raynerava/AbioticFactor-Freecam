@@ -1,0 +1,7 @@
+dist/
+*.zip
+*.log
+backup/
+captures/
+diagnostics/
+__pycache__/
